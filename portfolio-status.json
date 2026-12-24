@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "title": "Active Directory & IAM Lab",
+  "status": "In progress",
+  "progress": "Domain controller and core AD/DNS services verified; IAM exercises remain in progress",
+  "completed": [
+    "Configured Active Directory Domain Services and MARYKNOLLSISTERS.TEST domain",
+    "Verified DNS zones and core directory services",
+    "Investigated DFS Replication diagnostics and verified successful DFSR events"
+  ],
+  "note": "Planned provisioning, deprovisioning, access reviews, and Group Policy tests are not yet marked completed."
+}
